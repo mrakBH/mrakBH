@@ -9,7 +9,6 @@ intelligence. Security before speed. Cyberpunk by default.
 **Stack** — TypeScript · Go · Python · Rust · Swift
 **Based** — Cyprus
 
-> План → MVP → продажа. Без воды.
 
 ---
 
