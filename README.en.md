@@ -18,7 +18,7 @@ This profile is where I share tools and instructions you can use in your own pro
 | Project | What it does |
 | :--- | :--- |
 | **[ZASLON](https://zelon.org/)** | My products, AI education and a public tool library. |
-| **[LEGION](https://zelon.org/legion/)** | A trading scanner, strategy alerts and a community. Copy trading runs on OKX; connection instructions are available inside the private member group. |
+| **[LEGION](https://zelon.org/legion/)** | A trading scanner, strategy alerts and a community. |
 | **[KCODE](https://kcode.zelon.org/en/)** | Custom CRM, SaaS, internal systems, apps and AI automation. I lead projects from the initial brief through launch. |
 | **[Cascade](https://zelon.org/cascade/)** | Short AI video production and publishing on client-owned channels. |
 
