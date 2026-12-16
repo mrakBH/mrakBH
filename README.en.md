@@ -26,6 +26,8 @@ I’m **Kalter** (ISKIN). I founded [ZASLON](https://zelon.org/) and build softw
 
 ## Developer tools
 
+**[10 checks for development and CI](DEVTOOLS.en.md)** · Python 3.10+, no third-party packages.
+
 | Task | Repository |
 | --- | --- |
 | Pick a Qwen2.5 Coder size and compare local Ollama settings | [Local](https://github.com/mrakBH/zaslon-local) · [Bench](https://github.com/mrakBH/zaslon-bench) |

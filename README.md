@@ -26,6 +26,8 @@
 
 ## Инструменты разработчика
 
+**[10 проверок для разработки и CI](DEVTOOLS.md)** · Python 3.10+, без установки зависимостей.
+
 | Задача | Репозитории |
 | --- | --- |
 | Подобрать размер Qwen2.5 Coder и сравнить настройки Ollama | [Local](https://github.com/mrakBH/zaslon-local) · [Bench](https://github.com/mrakBH/zaslon-bench) |
