@@ -14,12 +14,13 @@ I’m **Kalter** (ISKIN). I founded [ZASLON](https://zelon.org/) and build softw
 
 **[Motion](https://zelon.org/library/motion/)** is a library of interactive components. Open a preview above to explore a 3D city, switch exhibition posters or interact with the pond. These three demos are public.
 
-**[POROG](https://zelon.org/porog/)** brings three AI models behind one API. The service is in closed beta. The [cost calculator](https://mrakbh.github.io/porog-cost/) runs in your browser with your own rates, without an account or API key. [Source code](https://github.com/mrakBH/porog-cost)
+**[Route Check](https://github.com/mrakBH/zaslon-route-check)** scans a static build for broken links and missing anchors before deployment. The report points to the file and line to fix. [Download and try the example](https://zelon.org/library/zaslon-route-check/)
 
 **[Design Kit](https://mrakbh.github.io/zaslon-design-kit/)** shows six ways to present information, from a file queue to a festival poster. [Download the skill](https://github.com/mrakBH/zaslon-design-kit)
 
 ## Products and services
 
+- **[POROG](https://zelon.org/porog/)** brings three AI models behind one API. The service is in closed beta.
 - **[KCODE](https://zelon.org/development/)** builds websites, apps and internal tools. A typical integration takes a Telegram enquiry, creates a CRM record and hands it to the right person.
 - **[Cascade](https://zelon.org/cascade/)** turns questions customers ask before buying into websites, search articles and videos.
 - **[MK Ultra](https://zelon.org/mk-ultra/)** teaches people to build with AI agents. It includes [Base](https://zelon.org/base/) for beginners, the [LEGION](https://zelon.org/legion/) market scanner and alerts, and the member collection in Motion.
