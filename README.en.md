@@ -1,47 +1,44 @@
-<p align="right"><a href="README.md">Русский</a> · <b>English</b></p>
-
-![Kalter — products, code and motion](assets/kalter-profile.svg)
+<a href="https://zelon.org/"><img width="100%" src="assets/kalter-en.jpg" alt="Kalter · Developer and entrepreneur"></a>
 
 <p align="center">
-  <a href="https://zelon.org/"><b>ZASLON</b></a> &nbsp; / &nbsp;
-  <a href="https://kcode.zelon.org/en/"><b>Development</b></a> &nbsp; / &nbsp;
-  <a href="https://zelon.org/library/"><b>Tools</b></a> &nbsp; / &nbsp;
-  <a href="https://t.me/mrak_dev"><b>Contact</b></a>
+<a href="https://t.me/mrak_dev"><b>Discuss a project</b></a> &nbsp; · &nbsp; <a href="https://zelon.org/development/"><b>Development</b></a> &nbsp; · &nbsp; <a href="https://zelon.org/library/motion/"><b>Motion</b></a> &nbsp; · &nbsp; <a href="https://zelon.org/library/"><b>Tools</b></a> &nbsp; · &nbsp; <a href="https://github.com/mrakBH/mrakBH/blob/main/README.md"><b>Русский</b></a>
 </p>
 
-I'm **Kalter**, a developer, trader and the creator of ZASLON. I build my own products, lead client development at KCODE, and use AI for coding, content and automation.
+I’m **Kalter** (ISKIN). I founded [ZASLON](https://zelon.org/) and build software with my team at [KCODE](https://zelon.org/development/). I work on web and mobile apps, customer portals, CRM integrations and AI tools.
 
-This profile is where I share tools and instructions you can use in your own projects. My products and learning resources live at [zelon.org](https://zelon.org/).
+**Have a workflow you want to automate?** [Send me a message](https://t.me/mrak_dev) with one example of what comes in, what your team does by hand and what should come out. I’ll help you scope the first release.
 
-### Current projects
+## Try my work
 
-| Project | What it does |
-| :--- | :--- |
-| **[ZASLON](https://zelon.org/)** | My products, AI education and a public tool library. |
-| **[LEGION](https://zelon.org/legion/)** | A trading scanner, strategy alerts and a community. |
-| **[KCODE](https://kcode.zelon.org/en/)** | Custom CRM, SaaS, internal systems, apps and AI automation. I lead projects from the initial brief through launch. |
-| **[Cascade](https://zelon.org/cascade/)** | Short AI video production and publishing on client-owned channels. |
+<p align="center"><a href="https://zelon.org/library/motion/#block-city"><img width="32%" src="assets/block-city.webp" alt="Miniature city"></a> <a href="https://zelon.org/library/motion/#print-room"><img width="32%" src="assets/print-room.webp" alt="Exhibition poster"></a> <a href="https://zelon.org/library/motion/#koi-garden"><img width="32%" src="assets/koi-garden.webp" alt="Koi pond"></a></p>
 
-### Use in your next build
+**[Motion](https://zelon.org/library/motion/)** is a library of interactive components. Open a preview above to explore a 3D city, switch exhibition posters or interact with the pond. These three demos are public.
 
-**[ZASLON Motion Kit →](https://github.com/mrakBH/zaslon-motion-kit)**  
-Six skills and a plugin for working with AI: briefs, HTML video, product launch films, GSAP, Remotion series and animation reviews. Russian and English documentation, with upstream attribution and licence notices preserved.
+**[POROG](https://zelon.org/porog/)** brings three AI models behind one API. The service is in closed beta. The [cost calculator](https://mrakbh.github.io/porog-cost/) runs in your browser with your own rates, without an account or API key. [Source code](https://github.com/mrakBH/porog-cost)
 
-```bash
-npx skills add mrakBH/zaslon-motion-kit
-```
+**[Design Kit](https://mrakbh.github.io/zaslon-design-kit/)** shows six ways to present information, from a file queue to a festival poster. [Download the skill](https://github.com/mrakBH/zaslon-design-kit)
 
-[Overview and installation](https://zelon.org/library/zaslon-motion-kit/) · [Tool library](https://zelon.org/library/) · [Articles](https://zelon.org/blog/)
+## Products and services
 
-### Learn with me
+- **[KCODE](https://zelon.org/development/)** builds websites, apps and internal tools. A typical integration takes a Telegram enquiry, creates a CRM record and hands it to the right person.
+- **[Cascade](https://zelon.org/cascade/)** turns questions customers ask before buying into websites, search articles and videos.
+- **[MK Ultra](https://zelon.org/mk-ultra/)** teaches people to build with AI agents. It includes [Base](https://zelon.org/base/) for beginners, the [LEGION](https://zelon.org/legion/) market scanner and alerts, and the member collection in Motion.
 
-**[БАЗА / BASE](https://zelon.org/base/)** covers everyday AI use, task definition and prompting for beginners.  
-**[MK Ultra](https://zelon.org/mk-ultra/)** focuses on building projects: workflows, agents, integrations and a community.
+## Developer tools
 
-Courses and most articles are in Russian. Motion Kit documentation is available in both languages.
+| Task | Repository |
+| --- | --- |
+| Pick a Qwen2.5 Coder size and compare local Ollama settings | [Local](https://github.com/mrakBH/zaslon-local) · [Bench](https://github.com/mrakBH/zaslon-bench) |
+| Check a UI at three widths and review animation exports | [Interface Kit](https://github.com/mrakBH/zaslon-interface-kit) · [Motion Kit](https://github.com/mrakBH/zaslon-motion-kit) |
+| Pick a coding skill and validate a plugin before release | [Grimoire](https://github.com/mrakBH/grimoire) · [Skill Check](https://github.com/mrakBH/zaslon-skill-check) |
+| Find public discussions and see which sources responded | [Recon](https://github.com/mrakBH/recon) |
 
-### Work together
+### Market data lab
 
-Building a service, an internal tool or improving an existing product? [Message me on Telegram](https://t.me/mrak_dev) with what you want to build.
+Six synthetic candles, three simulated round trips and an audit of every fee. [Replay the example](https://github.com/mrakBH/backtestlab#run-the-whole-example) locally without an exchange account.
 
-<sub>[Website](https://zelon.org/) · [Telegram](https://t.me/mrak_dev) · [X](https://x.com/ISKIN_GG) · [Instagram](https://www.instagram.com/iskin_db)</sub>
+[MarketPipe](https://github.com/mrakBH/marketpipe) → [Trading Contracts](https://github.com/mrakBH/trading-contracts) → [BacktestLab](https://github.com/mrakBH/backtestlab) → [ResearchAI](https://github.com/mrakBH/researchai). [RiskEngine](https://github.com/mrakBH/riskengine) explains size limits in a separate example.
+
+[Read the ZASLON blog in Russian](https://zelon.org/blog/) · [Work with me](https://t.me/mrak_dev)
+
+<sub>[ZASLON](https://zelon.org/)　 /　 [Telegram](https://t.me/mrak_dev)　 /　 [X](https://x.com/ISKIN_GG)　 /　 [Instagram](https://www.instagram.com/iskin_db)</sub>
